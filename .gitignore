@@ -1,0 +1,7 @@
+# Directories
+venv/
+
+# Files
+
+# Extensions
+*.pyc
