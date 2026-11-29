@@ -1,4 +1,7 @@
 # Directories
+.ipynb_checkpoints/
+.jupyter/
+.virtual_documents/
 venv/
 runtime/
 data/
