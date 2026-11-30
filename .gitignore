@@ -2,7 +2,7 @@
 .ipynb_checkpoints/
 .jupyter/
 .virtual_documents/
-venv/
+venv*/
 runtime/
 data/
 .vscode/
