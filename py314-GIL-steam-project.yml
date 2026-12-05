@@ -1,4 +1,4 @@
-name: py314t-steam-project-GIL
+name: py314-GIL-steam-project
 channels:
   - conda-forge
   - defaults
