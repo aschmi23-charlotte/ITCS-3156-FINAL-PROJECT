@@ -10,7 +10,7 @@ This repository contains the following files:
 * `py314t-steam-project.yml` - The conda environment file for the project.
 * `main-notebook.ipynb` - A Jupyter notebook containing all of the project code and displays project results.
 * `main-notebook-exp1.ipynb` - An HTML export of `main-notebook.ipynb`, containing results from the first project experiment.
-* `main-notebook-exp1.ipynb` - An HTML export of `main-notebook.ipynb`, containing results from the second project experiment.
+* `main-notebook-exp2.ipynb` - An HTML export of `main-notebook.ipynb`, containing results from the second project experiment.
 
 ## Environment
 
