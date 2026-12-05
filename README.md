@@ -14,15 +14,16 @@ This repository contains the following files:
 
 ## Environment
 
-It is highly recommended that you run the project using the provided conda environment when running `main-notebook.ipynb`.
+It is highly recommended that you use the provided conda environment when running `main-notebook.ipynb`.
 This project uses a multi-threaded, brute-force search to find the optimal hyper-parameters for the ML models, and the
-environment file specifies a free-threaded version of Python that gives a significant performance improvement.
+environment file specifies a free-threaded, GIL-optional version of CPython that gives a significant performance improvement.
+Standard CPython with the GIL enabled can take up to three times longer to run.
 
 To set up the environment, open an Anaconda terminal and run `conda create -f py314t-steam-project`.
 
 ## Dataset
 
-The dataset cor this project will be downloaded the first time you run `main-notebook.ipynb`.
+The dataset for this project will be downloaded the first time you run `main-notebook.ipynb`.
 
 You can also download it directly from Kaggle: [https://www.kaggle.com/datasets/nikdavis/steam-store-games](https://www.kaggle.com/datasets/nikdavis/steam-store-games)
 
