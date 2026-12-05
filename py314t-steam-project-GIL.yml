@@ -1,0 +1,20 @@
+name: py314t-steam-project-GIL
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - pip=26.2.2
+  - python=3.14.10
+  - python_abi=3.14
+  - pip:
+    - kagglehub 
+    - jupyter
+    - jupyter-core 
+    - jupyter-lsp
+    - python-lsp-server[all]
+    - numpy 
+    - pandas 
+    - scikit-learn 
+    - seaborn 
+    - tqdm
+    - matplotlib
