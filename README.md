@@ -6,6 +6,7 @@ This is the code repository for Alexander Schmid's final project for ITSC-3146: 
 This repository contains the following files:
 
 * `FinalProjectWriteup.docx` - The report paper that accompanies this repo.
+* `FinalProjectWriteup.pdf` - Same as above, but exported to PDF.
 * `py314t-steam-project.yml` - The conda environment file for the project.
 * `main-notebook.ipynb` - A Jupyter notebook containing all of the project code and displays project results.
 * `main-notebook-exp1.ipynb` - An HTML export of `main-notebook.ipynb`, containing results from the first project experiment.
