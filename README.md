@@ -19,6 +19,12 @@ environment file specifies a free-threaded version of Python that gives a signif
 
 To set up the environment, open an Anaconda terminal and run `conda create -f py314t-steam-project`.
 
+## Dataset
+
+The dataset cor this project will be downloaded the first time you run `main-notebook.ipynb`.
+
+You can also download it directly from Kaggle: [https://www.kaggle.com/datasets/nikdavis/steam-store-games](https://www.kaggle.com/datasets/nikdavis/steam-store-games)
+
 ## Misc.
 
 Project Author: Alexander Schmid
